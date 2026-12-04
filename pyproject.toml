@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saywhat-style-prompt"
+version = "0.1.0"
+description = "Whisper output style for saywhat: punctuated initial_prompt, plus an install patcher"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["whisper", "stt", "saywhat", "hermes", "punctuation", "initial_prompt"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+py-modules = ["saywhat_style_prompt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
